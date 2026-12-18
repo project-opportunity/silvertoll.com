@@ -85,6 +85,8 @@ nav a[aria-current]::before { content: ""; position: absolute; bottom: -9px; lef
 }
 .scene:not([data-slide="0"]) .landscape { display: none }
 .scene:not([data-slide="0"]) img { width: 82%; height: 100%; left: auto; right: 0; top: 0; object-fit: cover; transform: none; mask-image: linear-gradient(90deg,transparent,black 26%); object-position: 50% 30% }
+/* Frame the map itself between the tablet's two side panels. */
+.hero .scene[data-slide="3"] img { width: 104%; height: 145%; right: -24%; top: -25%; object-position: 50% 51% }
 .intro { display: flex; align-items: center; min-height: clamp(560px,43vw,735px); padding: clamp(60px,5vw,92px) 0 }
 .copy { width: min(45%,570px); text-shadow: 0 2px 5px #030707 }
 .eyebrow, .offer, .actions, .button, .subtitle, .flourish, .switcher, .round, .switcher>span, .divider, .controls { display: flex; align-items: center }
@@ -142,10 +144,11 @@ h1 { font-size: clamp(70px,6.87vw,111px); width: fit-content; margin: .24em 0 .3
   .companions { grid-column: 1/-1; margin-bottom: 32px; grid-template-columns: repeat(2,1fr) }
   .guide > details { scroll-margin-top: 12rem }
 }
-.companions li { display: flex; align-items: center; gap: 20px }
-.companions img { width: clamp(84px,7vw,112px); height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: center top; border: 1px solid #aa8a54; border-radius: 3px; flex: none }
+.companions li { display: flex; align-items: flex-start; gap: 20px }
+.companions img { width: clamp(84px,9vw,144px); height: auto; aspect-ratio: 441/713; object-fit: cover; object-position: center top; border: 1px solid #aa8a54; border-radius: 3px; flex: none }
 .companions h3 { color: var(--gold); font: 600 1.13em/1.2 var(--display); margin: 0 }
 .guide .companions p:not(.eyebrow) { margin-top: .3em; line-height: 1.43; font-size: .96em }
+.guide .companions p + p:not(.eyebrow) { margin-top: .65em }
 .companions strong { color: var(--paper) }
 details { border-block-start: 1px solid var(--line); padding: 0 0 1em }
 details:last-child { border-bottom: 1px solid var(--line) }
@@ -259,6 +262,7 @@ html:has(dialog[open]) { overflow: hidden }
   .scene { height: var(--frame) }
   .scene img { left: 49.25%; height: 119% }
   .scene:not([data-slide="0"]) img { width: 100%; object-position: center top; mask-image: none }
+  .hero .scene[data-slide="3"] img { width: 175%; right: -40%; top: -20% }
   .scene::after { background: linear-gradient(0deg,var(--ink),#090f10a8 14%,transparent 44%) }
   .landscape { background-size: 240% auto; mask-image: linear-gradient(90deg, transparent 22%, black 65%) }
   .intro { text-align: center; justify-content: center; padding: calc(var(--frame) - 12px) 0 46px; min-height: auto }
@@ -283,8 +287,7 @@ html:has(dialog[open]) { overflow: hidden }
   .section { padding-block: 46px }
   .grid { grid-template-columns: 1fr; gap: 24px }
   .grid figure,.grid figure:nth-child(-n+2) { grid-column: auto }
-  .companions li { align-items: flex-start }
-  .companions img { width: 24%; aspect-ratio: 441/713 }
+  .companions img { width: 24% }
   footer .wrap { flex-direction: column; text-align: center; gap: 22px }
   footer nav { gap: 18px; font-size: 16px }
   .controls { font-size: 15px; gap: 6px }

@@ -88,8 +88,8 @@ const switcher = document.querySelector(".switcher");
 const slides = [
   {src: "assets/cover.webp", alt: "Conrad and his companions beneath Castle Kamen."},
   {src: "assets/black-pines.webp", alt: "Mara leads Conrad and Davor along a snowbound track."},
-  {src: "assets/crossing.webp", alt: "The ferryman waits beside a chest below the broken bridge."},
-  {src: "assets/saint-vlast.webp", alt: "The party meets a monk at the snowy abbey gate."}
+  {src: "assets/saint-vlast.webp", alt: "The party meets a monk at the snowy abbey gate."},
+  {src: "assets/orsava.webp", alt: "The map of Orsava marks the party’s position at the river crossing."}
 ];
 let current = 0;
 function updateScene() {
